@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071218">
+  <title>Isotope Thermopile — Containment Run</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Isotope Thermopile home"><span class="brand-mark">◈</span><span>ISOTOPE<span class="brand-light"> / THERMOPILE</span></span></a>
+      <div class="live"><span class="live-dot"></span> CONTAINMENT NETWORK ONLINE</div>
+      <div class="serial">TECHNICIAN 07 <span>·</span> SHIFT 03</div>
+    </header>
+    <section class="intro">
+      <div><div class="eyebrow">FIELD OPERATIONS <span>—</span> CYCLOTRON ANNEX</div><h1>CONTAINMENT<br><span>RUN</span><i class="title-dot">.</i></h1><p class="lede">Balance the thermal gradient. Power the seals. Get out before the particle wake closes in.</p></div>
+      <div class="mission"><div class="mission-label">MISSION BRIEF <span>NO. 014</span></div><p>Thermopile rigs convert the difference between hot and cold into door power. Carry an ember to a cooling sink, then cross the generator to bank the charge.</p><div class="objective"><span class="objective-icon">↗</span><span>POWER EACH AUXILIARY SEAL</span></div></div>
+    </section>
+    <section class="game-layout">
+      <div class="game-card">
+        <div class="game-head"><div class="room-name"><span class="room-kicker">CURRENT SECTOR</span><strong id="roomName">01 / TRANSFER BAY</strong></div><div class="room-progress" id="roomDots"><span class="active"></span><span></span><span></span></div><button id="soundButton" class="icon-button" aria-label="Toggle sound">♫ <small>ON</small></button></div>
+        <div class="canvas-wrap"><canvas id="game" width="800" height="480" aria-label="Cyclotron containment puzzle game"></canvas><div id="overlay" class="overlay"><div class="overlay-panel"><div class="overlay-symbol">◈</div><div class="eyebrow">THERMAL SYSTEMS RESTORED</div><h2>RUN COMPLETE</h2><p>Three seals powered. Containment is stable—for now.</p><button id="restartButton" class="primary-button">RUN IT AGAIN <span>↗</span></button></div></div><div class="toast" id="toast"></div></div>
+        <div class="game-foot"><div class="status-line"><span class="pulse"></span><span id="statusText">SYSTEMS STABLE</span></div><div class="game-tip" id="tipText">FIND AN EMBER TO START THE THERMAL LOOP</div></div>
+      </div>
+      <aside class="side-panel">
+        <div class="panel-block power-block"><div class="panel-title">SEAL POWER <span id="powerText">00%</span></div><div class="power-track"><div class="power-fill" id="powerFill"></div><div class="power-ticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="power-note"><span id="powerState">AUXILIARY DOOR LOCKED</span><span class="lock-icon">⌑</span></div></div>
+        <div class="panel-block"><div class="panel-title">THERMAL DIFFERENTIAL <span class="mini-unit">ΔT</span></div><div class="thermal-readout"><div><span class="temp-icon hot">●</span><span>HOT CORE</span><b id="hotTemp">— °C</b></div><div class="thermal-divider">→</div><div><span class="temp-icon cold">●</span><span>COLD SINK</span><b id="coldTemp">— °C</b></div></div><div class="gradient-bar"><span></span><i></i></div><div class="gradient-label"><span>LOW</span><span id="deltaText">NO GRADIENT</span><span>HIGH</span></div></div>
+        <div class="panel-block controls-block"><div class="panel-title">FIELD CONTROLS <span class="mini-unit">KEYS</span></div><div class="control-row"><div class="key-cluster"><kbd>W</kbd><div><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div></div><span>MOVE TECHNICIAN</span></div><div class="control-row"><kbd class="wide-key">SPACE</kbd><span>SHIFT FRICTION STATE</span></div><div class="control-row"><kbd class="wide-key">R</kbd><span>RESTART SECTOR</span></div><div class="friction-state"><span class="state-orb" id="stateOrb"></span><span>ROOM FRICTION</span><b id="frictionLabel">HIGH</b></div></div>
+        <div class="hint"><span>i</span><p><b>Field note</b><br>High friction gives you precise control. Zero friction lets you glide farther—but your particle wake lingers.</p></div>
+      </aside>
+    </section>
+    <footer><span>ISOTOPE THERMOPILE <i>·</i> ANNEX OPERATIONS</span><span>KEEP YOUR COOL. KEEP MOVING.</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
