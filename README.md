@@ -18,7 +18,13 @@ The ember cools while carried, so plan a route from the core to the sink. Switch
 | --- | --- |
 | WASD or arrow keys | Move |
 | Space | Toggle high and zero friction |
+| P | Pause or resume |
 | R | Restart the current sector |
+| Escape | Close the field manual |
+
+On touch screens, use the on-screen direction pad and friction button. A connected gamepad can move with its left stick and switch friction with the A button. The header includes help, sound, and high-contrast controls; effect volume can be adjusted in the field controls panel.
+
+Sound, contrast, volume, cleared-run count, and personal-best time are saved in the browser's local storage.
 
 ## Files
 
