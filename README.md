@@ -24,6 +24,8 @@ The ember cools while carried, so plan a route from the core to the sink. Switch
 
 On touch screens, use the on-screen direction pad and friction button. A connected gamepad can move with its left stick and switch friction with the A button. The header includes help, sound, and high-contrast controls; effect volume can be adjusted in the field controls panel.
 
+On a gamepad, **A** switches friction and **B** pauses or resumes. Keyboard users can follow the visible focus outline while tabbing through the controls.
+
 Sound, contrast, volume, cleared-run count, and personal-best time are saved in the browser's local storage.
 
 ## Files
